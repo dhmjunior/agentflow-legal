@@ -2,6 +2,8 @@
 title: AgentFlow – Terms of Service
 ---
 
+<p><img src="{{ '/assets/agentflow-icon-256.png' | relative_url }}" alt="AgentFlow logo" width="48" height="48" style="vertical-align:middle;border-radius:8px"> <strong style="vertical-align:middle;font-size:1.25em">AgentFlow</strong></p>
+
 # AgentFlow – Terms of Service
 
 _Last updated: November 27, 2026_
